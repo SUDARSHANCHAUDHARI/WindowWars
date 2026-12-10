@@ -152,8 +152,8 @@ test("README documents running, controls, accessibility, audio, and verification
 });
 
 test("README and package metadata identify the verified author", () => {
-  assert.match(readme, /## Author/);
-  assert.match(readme, /Sudarshan Chaudhari/);
+  assert.match(readme, /## About/);
+  assert.match(readme, /Sudarshan (Kishor )?Chaudhari/);
   assert.match(readme, /SudarshanTechLabs/);
   assert.match(readme, /SUDARSHANCHAUDHARI/);
   assert.match(readme, /sunny\.sudarshan@gmail\.com/);
